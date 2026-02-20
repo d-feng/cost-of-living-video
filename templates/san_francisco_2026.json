@@ -1,0 +1,130 @@
+{
+  "city": "San Francisco",
+  "state": "CA",
+  "state_full": "California",
+  "year": 2026,
+
+  "local": {
+    "landmarks": "Golden Gate Bridge, Transamerica Pyramid, cable cars",
+    "nickname": "The City by the Bay",
+    "grocery_store": "Safeway",
+    "highway": "US-101",
+    "climate": "cool foggy summers, mild winters, microclimates",
+    "vibe": "tech hub, startup culture, progressive city"
+  },
+
+  "income": {
+    "annual_salary": 95000,
+    "monthly_gross": 7917,
+    "source": {
+      "agency": "U.S. Census Bureau",
+      "dataset": "ACS 2019–2023",
+      "release_note": "latest official release as of 2025",
+      "income_type": "Median Household Income",
+      "median_range": "$126,000–130,000/year"
+    }
+  },
+
+  "taxes": {
+    "federal": 1050,
+    "social_security": 491,
+    "medicare": 115,
+    "state": 480,
+    "city": 0,
+    "total": 2136,
+    "notes": "California state income tax, no city tax"
+  },
+
+  "monthly_net": 5781,
+
+  "expenses": {
+    "housing": {
+      "items": [
+        {"name": "1BR Apartment", "amount": 3200}
+      ],
+      "total": 3200,
+      "range": "$2,800–4,000"
+    },
+    "utilities": {
+      "items": [
+        {"name": "Electric", "amount": 80},
+        {"name": "Water", "amount": 50},
+        {"name": "Internet", "amount": 70}
+      ],
+      "total": 200,
+      "range": "$170–260"
+    },
+    "food": {
+      "items": [
+        {"name": "Groceries", "amount": 550},
+        {"name": "Eating Out", "amount": 400}
+      ],
+      "total": 950,
+      "range": "$750–1,200"
+    },
+    "transportation": {
+      "items": [
+        {"name": "BART/Muni Pass", "amount": 100},
+        {"name": "Uber/Lyft", "amount": 150},
+        {"name": "Occasional Car", "amount": 100}
+      ],
+      "total": 350,
+      "range": "$250–500",
+      "notes": "Public transit + rideshare"
+    },
+    "lifestyle": {
+      "items": [
+        {"name": "Cell Phone", "amount": 85},
+        {"name": "Gym", "amount": 70},
+        {"name": "Entertainment", "amount": 350}
+      ],
+      "total": 505,
+      "range": "$400–700"
+    }
+  },
+
+  "summary": {
+    "total_expenses": 5205,
+    "savings": 576,
+    "savings_pct": 10,
+    "badge": {
+      "emoji": "🟡",
+      "text": "Tight"
+    }
+  },
+
+  "disclaimer": {
+    "inflation_note": "~5% inflation adjusted to 2026",
+    "assumptions": "Single adult, public transit, employer healthcare. Lifestyle varies.",
+    "variation_note": "Actual costs may vary by neighborhood and lifestyle."
+  },
+
+  "comfort_salary": {
+    "annual_salary": 115000,
+    "monthly_gross": 9583,
+    "jobs": [
+      {"title": "Software Engineer", "salary": "$120-180K"},
+      {"title": "Product Manager", "salary": "$130-170K"},
+      {"title": "Data Scientist", "salary": "$115-160K"},
+      {"title": "DevOps Engineer", "salary": "$120-165K"},
+      {"title": "UX Designer", "salary": "$110-145K"}
+    ]
+  },
+
+  "video_prompts": {
+    "hook": "Dramatic vertical view of {city} {state_full} skyline at sunset, {landmarks}, mobile wallpaper style",
+    "income": "Modern {city} tech office, paycheck on desk, laptop, {state_full} professional setting, {vibe}",
+    "taxes": "Tax documents on desk, calculator, W-2 form, {state_full} tax paperwork, {state_full} flag, simple paperwork",
+    "takehome": "Smartphone banking app, {state_full} bank, direct deposit notification, good balance",
+    "housing": "Modern {city} apartment building, Victorian style, for rent sign, hilly street",
+    "utilities": "Electric meter on wall, utility bills, {climate}, home utilities",
+    "food": "{grocery_store} grocery store, shopping cart with balanced groceries, milk carton, eggs, orange juice, fresh fruits, vegetables, bread loaf, meat package, cheese, healthy food shopping",
+    "transport": "BART train station, Muni bus, rideshare app, {state_full} public transit, urban commute",
+    "lifestyle": "Smartphone with apps, gym membership card, entertainment tickets, lifestyle spending",
+    "total": "Budget spreadsheet on laptop, expense tracking app, {city} cost breakdown",
+    "savings": "Piggy bank with coins, savings growing, financial security, {state_full} prosperity",
+    "badge": "Clean gradient background, {city} skyline silhouette, Golden Gate Bridge icon, infographic style",
+    "comfort": "Professional office workers, diverse careers, {city} tech district, Silicon Valley professionals, career growth",
+    "source": "Clean dark background with subtle document texture, official data style, infographic"
+  }
+}

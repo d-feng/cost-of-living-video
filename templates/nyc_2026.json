@@ -1,0 +1,130 @@
+{
+  "city": "New York City",
+  "state": "NY",
+  "state_full": "New York",
+  "year": 2026,
+
+  "local": {
+    "landmarks": "Manhattan skyline, Empire State Building, Times Square",
+    "nickname": "The Big Apple",
+    "grocery_store": "Trader Joe's",
+    "highway": "I-95",
+    "climate": "cold winters, hot summers, four seasons",
+    "vibe": "fast-paced city life, finance and media capital"
+  },
+
+  "income": {
+    "annual_salary": 75000,
+    "monthly_gross": 6250,
+    "source": {
+      "agency": "U.S. Census Bureau",
+      "dataset": "ACS 2019–2023",
+      "release_note": "latest official release as of 2025",
+      "income_type": "Median Household Income",
+      "median_range": "$74,000–76,000/year"
+    }
+  },
+
+  "taxes": {
+    "federal": 680,
+    "social_security": 388,
+    "medicare": 91,
+    "state": 350,
+    "city": 200,
+    "total": 1709,
+    "notes": "NY state + NYC city income tax"
+  },
+
+  "monthly_net": 4541,
+
+  "expenses": {
+    "housing": {
+      "items": [
+        {"name": "1BR Apartment", "amount": 2800}
+      ],
+      "total": 2800,
+      "range": "$2,400–3,500"
+    },
+    "utilities": {
+      "items": [
+        {"name": "Electric", "amount": 100},
+        {"name": "Gas/Heat", "amount": 80},
+        {"name": "Internet", "amount": 60}
+      ],
+      "total": 240,
+      "range": "$200–300"
+    },
+    "food": {
+      "items": [
+        {"name": "Groceries", "amount": 500},
+        {"name": "Eating Out", "amount": 350}
+      ],
+      "total": 850,
+      "range": "$700–1,000"
+    },
+    "transportation": {
+      "items": [
+        {"name": "Metro Card", "amount": 132},
+        {"name": "Uber/Lyft", "amount": 100},
+        {"name": "Occasional Taxi", "amount": 50}
+      ],
+      "total": 282,
+      "range": "$130–400",
+      "notes": "Public transit focused, no car"
+    },
+    "lifestyle": {
+      "items": [
+        {"name": "Cell Phone", "amount": 80},
+        {"name": "Gym", "amount": 60},
+        {"name": "Entertainment", "amount": 300}
+      ],
+      "total": 440,
+      "range": "$350–600"
+    }
+  },
+
+  "summary": {
+    "total_expenses": 4612,
+    "savings": -71,
+    "savings_pct": -2,
+    "badge": {
+      "emoji": "🔴",
+      "text": "Risky"
+    }
+  },
+
+  "disclaimer": {
+    "inflation_note": "~5% inflation adjusted to 2026",
+    "assumptions": "Single adult, public transit, employer healthcare. Lifestyle varies.",
+    "variation_note": "Actual costs may vary by borough and lifestyle."
+  },
+
+  "comfort_salary": {
+    "annual_salary": 95000,
+    "monthly_gross": 7917,
+    "jobs": [
+      {"title": "Software Engineer", "salary": "$95-130K"},
+      {"title": "Financial Analyst", "salary": "$90-120K"},
+      {"title": "Marketing Manager", "salary": "$95-125K"},
+      {"title": "Data Scientist", "salary": "$100-140K"},
+      {"title": "UX Designer", "salary": "$90-115K"}
+    ]
+  },
+
+  "video_prompts": {
+    "hook": "Dramatic vertical view of {city} {state_full} skyline at sunset, {landmarks}, mobile wallpaper style",
+    "income": "Modern {city} office, paycheck on desk, laptop, {state_full} professional setting, {vibe}",
+    "taxes": "Tax documents on desk, calculator, W-2 form, {state_full} tax paperwork, {state_full} flag, simple paperwork",
+    "takehome": "Smartphone banking app, {state_full} bank, direct deposit notification, good balance",
+    "housing": "Modern {city} apartment building, {state_full} style, brownstone, for rent sign, urban setting",
+    "utilities": "Electric meter on wall, radiator heater, utility bills, {climate}, home utilities",
+    "food": "{grocery_store} grocery store, shopping cart with balanced groceries, milk carton, eggs, orange juice, fresh fruits, vegetables, bread loaf, meat package, cheese, healthy food shopping",
+    "transport": "NYC subway station, MetroCard, yellow taxi, {state_full} public transit, urban commute",
+    "lifestyle": "Smartphone with apps, gym membership card, entertainment tickets, lifestyle spending",
+    "total": "Budget spreadsheet on laptop, expense tracking app, {city} cost breakdown",
+    "savings": "Piggy bank with coins, savings growing, financial security, {state_full} prosperity",
+    "badge": "Clean gradient background, {city} skyline silhouette, {state_full} icon, infographic style",
+    "comfort": "Professional office workers, diverse careers, {city} business district, Wall Street professionals, career growth",
+    "source": "Clean dark background with subtle document texture, official data style, infographic"
+  }
+}

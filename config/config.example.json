@@ -1,0 +1,45 @@
+{
+  "api_keys": {
+    "google_cloud": {
+      "project_id": "your-project-id",
+      "api_key": "YOUR_GOOGLE_API_KEY",
+      "description": "For Veo3 video generation and Nano Banana (Gemini 2.5 Flash) image generation"
+    },
+    "openai": {
+      "api_key": "YOUR_OPENAI_API_KEY",
+      "description": "For DALL-E image generation (optional)"
+    },
+    "stability_ai": {
+      "api_key": "YOUR_STABILITY_API_KEY",
+      "description": "For Stable Diffusion image generation (optional)"
+    },
+    "replicate": {
+      "api_key": "YOUR_REPLICATE_API_KEY",
+      "description": "For Flux/other models (optional)"
+    }
+  },
+  "defaults": {
+    "video_api": "veo3",
+    "image_api": "nano_banana",
+    "output_directory": "~/Videos/cost-of-living",
+    "reference_image_style": "photorealistic",
+    "video_duration_seconds": 5,
+    "video_resolution": "1080p"
+  },
+  "cost_of_living_presets": {
+    "scenes": [
+      "grocery_store",
+      "gas_station",
+      "housing",
+      "utilities",
+      "healthcare",
+      "transportation",
+      "education"
+    ],
+    "style_consistency": {
+      "maintain_color_palette": true,
+      "maintain_lighting": true,
+      "maintain_character_appearance": true
+    }
+  }
+}

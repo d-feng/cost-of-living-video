@@ -1,0 +1,131 @@
+{
+  "city": "Seattle",
+  "state": "WA",
+  "state_full": "Washington",
+  "year": 2026,
+
+  "local": {
+    "landmarks": "Space Needle, downtown skyline, Mount Rainier",
+    "nickname": "Emerald City",
+    "grocery_store": "QFC",
+    "highway": "I-5",
+    "climate": "rainy mild climate, overcast skies, green forests",
+    "vibe": "tech hub, coffee culture, Pacific Northwest lifestyle"
+  },
+
+  "income": {
+    "annual_salary": 80000,
+    "monthly_gross": 6667,
+    "source": {
+      "agency": "U.S. Census Bureau",
+      "dataset": "ACS 2019–2023",
+      "release_note": "latest official release as of 2025",
+      "income_type": "Median Household Income",
+      "median_range": "$110,000–115,000/year"
+    }
+  },
+
+  "taxes": {
+    "federal": 780,
+    "social_security": 413,
+    "medicare": 97,
+    "state": 0,
+    "city": 0,
+    "total": 1290,
+    "notes": "Washington has no state income tax"
+  },
+
+  "monthly_net": 5377,
+
+  "expenses": {
+    "housing": {
+      "items": [
+        {"name": "1BR Apartment", "amount": 2100}
+      ],
+      "total": 2100,
+      "range": "$1,800–2,600"
+    },
+    "utilities": {
+      "items": [
+        {"name": "Electric", "amount": 85},
+        {"name": "Water", "amount": 50},
+        {"name": "Internet", "amount": 60}
+      ],
+      "total": 195,
+      "range": "$170–240"
+    },
+    "food": {
+      "items": [
+        {"name": "Groceries", "amount": 480},
+        {"name": "Eating Out", "amount": 320}
+      ],
+      "total": 800,
+      "range": "$650–950"
+    },
+    "transportation": {
+      "items": [
+        {"name": "Car Payment", "amount": 450},
+        {"name": "Gas", "amount": 180},
+        {"name": "Insurance", "amount": 160},
+        {"name": "Maintenance", "amount": 55}
+      ],
+      "total": 845,
+      "range": "$750–950",
+      "notes": "Car + occasional transit"
+    },
+    "lifestyle": {
+      "items": [
+        {"name": "Cell Phone", "amount": 80},
+        {"name": "Gym", "amount": 55},
+        {"name": "Entertainment", "amount": 300}
+      ],
+      "total": 435,
+      "range": "$350–580"
+    }
+  },
+
+  "summary": {
+    "total_expenses": 4375,
+    "savings": 1002,
+    "savings_pct": 19,
+    "badge": {
+      "emoji": "🟡",
+      "text": "Tight"
+    }
+  },
+
+  "disclaimer": {
+    "inflation_note": "~5% inflation adjusted to 2026",
+    "assumptions": "Single adult, one car, employer healthcare. Lifestyle varies.",
+    "variation_note": "Actual costs may vary by neighborhood and lifestyle."
+  },
+
+  "comfort_salary": {
+    "annual_salary": 92000,
+    "monthly_gross": 7667,
+    "jobs": [
+      {"title": "Software Engineer", "salary": "$100-150K"},
+      {"title": "Product Manager", "salary": "$110-145K"},
+      {"title": "Data Scientist", "salary": "$95-135K"},
+      {"title": "Cloud Architect", "salary": "$120-160K"},
+      {"title": "UX Designer", "salary": "$90-120K"}
+    ]
+  },
+
+  "video_prompts": {
+    "hook": "Dramatic vertical view of {city} {state_full} skyline at sunset, {landmarks}, mobile wallpaper style",
+    "income": "Modern {city} tech office, paycheck on desk, laptop, {state_full} professional setting, {vibe}",
+    "taxes": "Tax documents on desk, calculator, W-2 form, no state income tax, {state_full} flag, simple paperwork",
+    "takehome": "Smartphone banking app, {state_full} bank, direct deposit notification, good balance",
+    "housing": "Modern {city} apartment building, {state_full} style, for rent sign, rainy day",
+    "utilities": "Electric meter on wall, heating unit, utility bills, {climate}, home utilities",
+    "food": "{grocery_store} grocery store, shopping cart with balanced groceries, milk carton, eggs, orange juice, fresh fruits, vegetables, bread loaf, meat package, cheese, healthy food shopping",
+    "transport": "Modern Ford or Toyota car at {city} gas station, filling up fuel, {state_full} car culture, clean suburban gas station, everyday commute",
+    "lifestyle": "Smartphone with apps, gym membership card, entertainment tickets, lifestyle spending",
+    "total": "Budget spreadsheet on laptop, expense tracking app, {city} cost breakdown",
+    "savings": "Piggy bank with coins, savings growing, financial security, {state_full} prosperity",
+    "badge": "Clean gradient background, {city} skyline silhouette, Space Needle icon, infographic style",
+    "comfort": "Professional office workers, diverse careers, {city} tech district, Amazon Microsoft professionals, career growth",
+    "source": "Clean dark background with subtle document texture, official data style, infographic"
+  }
+}

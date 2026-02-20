@@ -1,0 +1,131 @@
+{
+  "city": "Austin",
+  "state": "TX",
+  "state_full": "Texas",
+  "year": 2026,
+
+  "local": {
+    "landmarks": "Texas State Capitol, downtown skyline, Congress Avenue",
+    "nickname": "Live Music Capital",
+    "grocery_store": "HEB",
+    "highway": "I-35",
+    "climate": "hot summers, mild winters, Texas heat",
+    "vibe": "tech hub, live music scene, Keep Austin Weird"
+  },
+
+  "income": {
+    "annual_salary": 65000,
+    "monthly_gross": 5417,
+    "source": {
+      "agency": "U.S. Census Bureau",
+      "dataset": "ACS 2019–2023",
+      "release_note": "latest official release as of 2025",
+      "income_type": "Median Household Income",
+      "median_range": "$84,000–87,000/year"
+    }
+  },
+
+  "taxes": {
+    "federal": 520,
+    "social_security": 336,
+    "medicare": 79,
+    "state": 0,
+    "city": 0,
+    "total": 935,
+    "notes": "Texas has no state or city income tax"
+  },
+
+  "monthly_net": 4482,
+
+  "expenses": {
+    "housing": {
+      "items": [
+        {"name": "1BR Apartment", "amount": 1550}
+      ],
+      "total": 1550,
+      "range": "$1,350–1,900"
+    },
+    "utilities": {
+      "items": [
+        {"name": "Electric", "amount": 130},
+        {"name": "Water", "amount": 45},
+        {"name": "Internet", "amount": 55}
+      ],
+      "total": 230,
+      "range": "$190–280"
+    },
+    "food": {
+      "items": [
+        {"name": "Groceries", "amount": 400},
+        {"name": "Eating Out", "amount": 250}
+      ],
+      "total": 650,
+      "range": "$520–780"
+    },
+    "transportation": {
+      "items": [
+        {"name": "Car Payment", "amount": 450},
+        {"name": "Gas", "amount": 180},
+        {"name": "Insurance", "amount": 170},
+        {"name": "Maintenance", "amount": 55}
+      ],
+      "total": 855,
+      "range": "$750–950",
+      "notes": "Car needed in Austin"
+    },
+    "lifestyle": {
+      "items": [
+        {"name": "Cell Phone", "amount": 75},
+        {"name": "Gym", "amount": 40},
+        {"name": "Entertainment", "amount": 280}
+      ],
+      "total": 395,
+      "range": "$320–520"
+    }
+  },
+
+  "summary": {
+    "total_expenses": 3680,
+    "savings": 802,
+    "savings_pct": 18,
+    "badge": {
+      "emoji": "🟡",
+      "text": "Tight"
+    }
+  },
+
+  "disclaimer": {
+    "inflation_note": "~5% inflation adjusted to 2026",
+    "assumptions": "Single adult, one car, employer healthcare. Lifestyle varies.",
+    "variation_note": "Actual costs may vary by neighborhood and lifestyle."
+  },
+
+  "comfort_salary": {
+    "annual_salary": 75000,
+    "monthly_gross": 6250,
+    "jobs": [
+      {"title": "Software Engineer", "salary": "$80-120K"},
+      {"title": "Data Analyst", "salary": "$70-95K"},
+      {"title": "Product Manager", "salary": "$85-115K"},
+      {"title": "UX Designer", "salary": "$75-100K"},
+      {"title": "DevOps Engineer", "salary": "$85-115K"}
+    ]
+  },
+
+  "video_prompts": {
+    "hook": "Dramatic vertical view of {city} {state_full} skyline at sunset, {landmarks}, mobile wallpaper style",
+    "income": "Modern {city} tech office, paycheck on desk, laptop, {state_full} professional setting, {vibe}",
+    "taxes": "Tax documents on desk, calculator, W-2 form, no state tax, {state_full} flag, simple paperwork",
+    "takehome": "Smartphone banking app, {state_full} bank, direct deposit notification, good balance",
+    "housing": "Modern {city} apartment complex, {state_full} style, pool area, for rent sign, sunny day",
+    "utilities": "Electric meter on wall, AC unit, utility bills, {climate}, home utilities",
+    "food": "{grocery_store} grocery store, shopping cart with balanced groceries, milk carton, eggs, orange juice, fresh fruits, vegetables, bread loaf, meat package, cheese, healthy food shopping",
+    "transport": "Modern Ford or Toyota car at {city} gas station, filling up fuel, {state_full} car culture, clean suburban gas station, everyday commute",
+    "lifestyle": "Smartphone with apps, gym membership card, entertainment tickets, lifestyle spending",
+    "total": "Budget spreadsheet on laptop, expense tracking app, {city} cost breakdown",
+    "savings": "Piggy bank with coins, savings growing, financial security, {state_full} prosperity",
+    "badge": "Clean gradient background, {city} skyline silhouette, {state_full} star, infographic style",
+    "comfort": "Professional office workers, diverse careers, {city} tech district, startup professionals, career growth",
+    "source": "Clean dark background with subtle document texture, official data style, infographic"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "city": "Chicago",
+  "state": "IL",
+  "state_full": "Illinois",
+  "year": 2026,
+
+  "local": {
+    "landmarks": "Willis Tower, Cloud Gate Bean, Lake Michigan skyline",
+    "nickname": "The Windy City",
+    "grocery_store": "Jewel-Osco",
+    "highway": "I-90",
+    "climate": "cold harsh winters, hot humid summers",
+    "vibe": "Midwest metropolis, finance hub, deep-dish pizza"
+  },
+
+  "income": {
+    "annual_salary": 65000,
+    "monthly_gross": 5417,
+    "source": {
+      "agency": "U.S. Census Bureau",
+      "dataset": "ACS 2019–2023",
+      "release_note": "latest official release as of 2025",
+      "income_type": "Median Household Income",
+      "median_range": "$65,000–68,000/year"
+    }
+  },
+
+  "taxes": {
+    "federal": 520,
+    "social_security": 336,
+    "medicare": 79,
+    "state": 265,
+    "city": 0,
+    "total": 1200,
+    "notes": "Illinois flat 4.95% state tax, no city tax"
+  },
+
+  "monthly_net": 4217,
+
+  "expenses": {
+    "housing": {
+      "items": [
+        {"name": "1BR Apartment", "amount": 1700}
+      ],
+      "total": 1700,
+      "range": "$1,400–2,200"
+    },
+    "utilities": {
+      "items": [
+        {"name": "Electric", "amount": 80},
+        {"name": "Gas/Heat", "amount": 100},
+        {"name": "Internet", "amount": 55}
+      ],
+      "total": 235,
+      "range": "$200–300"
+    },
+    "food": {
+      "items": [
+        {"name": "Groceries", "amount": 400},
+        {"name": "Eating Out", "amount": 250}
+      ],
+      "total": 650,
+      "range": "$520–780"
+    },
+    "transportation": {
+      "items": [
+        {"name": "CTA Pass", "amount": 105},
+        {"name": "Uber/Lyft", "amount": 80},
+        {"name": "Occasional Car", "amount": 60}
+      ],
+      "total": 245,
+      "range": "$105–400",
+      "notes": "Public transit focused"
+    },
+    "lifestyle": {
+      "items": [
+        {"name": "Cell Phone", "amount": 75},
+        {"name": "Gym", "amount": 45},
+        {"name": "Entertainment", "amount": 250}
+      ],
+      "total": 370,
+      "range": "$300–500"
+    }
+  },
+
+  "summary": {
+    "total_expenses": 3200,
+    "savings": 1017,
+    "savings_pct": 24,
+    "badge": {
+      "emoji": "🟡",
+      "text": "Tight"
+    }
+  },
+
+  "disclaimer": {
+    "inflation_note": "~5% inflation adjusted to 2026",
+    "assumptions": "Single adult, public transit, employer healthcare. Lifestyle varies.",
+    "variation_note": "Actual costs may vary by neighborhood and lifestyle."
+  },
+
+  "comfort_salary": {
+    "annual_salary": 72000,
+    "monthly_gross": 6000,
+    "jobs": [
+      {"title": "Software Developer", "salary": "$75-100K"},
+      {"title": "Financial Analyst", "salary": "$70-95K"},
+      {"title": "Marketing Manager", "salary": "$72-95K"},
+      {"title": "Registered Nurse", "salary": "$70-90K"},
+      {"title": "Mechanical Engineer", "salary": "$72-95K"}
+    ]
+  },
+
+  "video_prompts": {
+    "hook": "Dramatic vertical view of {city} {state_full} skyline at sunset, {landmarks}, mobile wallpaper style",
+    "income": "Modern {city} office, paycheck on desk, laptop, {state_full} professional setting, {vibe}",
+    "taxes": "Tax documents on desk, calculator, W-2 form, {state_full} tax paperwork, {state_full} flag, simple paperwork",
+    "takehome": "Smartphone banking app, {state_full} bank, direct deposit notification, good balance",
+    "housing": "Modern {city} apartment building, brick style, for rent sign, urban setting",
+    "utilities": "Electric meter on wall, radiator heater, utility bills, {climate}, home utilities",
+    "food": "{grocery_store} grocery store, shopping cart with balanced groceries, milk carton, eggs, orange juice, fresh fruits, vegetables, bread loaf, meat package, cheese, healthy food shopping",
+    "transport": "Chicago L train station, CTA bus, {state_full} public transit, urban commute",
+    "lifestyle": "Smartphone with apps, gym membership card, entertainment tickets, lifestyle spending",
+    "total": "Budget spreadsheet on laptop, expense tracking app, {city} cost breakdown",
+    "savings": "Piggy bank with coins, savings growing, financial security, {state_full} prosperity",
+    "badge": "Clean gradient background, {city} skyline silhouette, {state_full} star icon, infographic style",
+    "comfort": "Professional office workers, diverse careers, {city} business district, Loop professionals, career growth",
+    "source": "Clean dark background with subtle document texture, official data style, infographic"
+  }
+}

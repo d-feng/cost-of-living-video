@@ -1,0 +1,131 @@
+{
+  "city": "Miami",
+  "state": "FL",
+  "state_full": "Florida",
+  "year": 2026,
+
+  "local": {
+    "landmarks": "Miami Beach, downtown skyline, Art Deco district",
+    "nickname": "Magic City",
+    "grocery_store": "Publix",
+    "highway": "I-95",
+    "climate": "tropical hot humid, hurricane season, sunny beaches",
+    "vibe": "beach lifestyle, Latin culture, nightlife scene"
+  },
+
+  "income": {
+    "annual_salary": 58000,
+    "monthly_gross": 4833,
+    "source": {
+      "agency": "U.S. Census Bureau",
+      "dataset": "ACS 2019–2023",
+      "release_note": "latest official release as of 2025",
+      "income_type": "Median Household Income",
+      "median_range": "$56,000–60,000/year"
+    }
+  },
+
+  "taxes": {
+    "federal": 420,
+    "social_security": 300,
+    "medicare": 70,
+    "state": 0,
+    "city": 0,
+    "total": 790,
+    "notes": "Florida has no state income tax"
+  },
+
+  "monthly_net": 4043,
+
+  "expenses": {
+    "housing": {
+      "items": [
+        {"name": "1BR Apartment", "amount": 2000}
+      ],
+      "total": 2000,
+      "range": "$1,700–2,500"
+    },
+    "utilities": {
+      "items": [
+        {"name": "Electric", "amount": 140},
+        {"name": "Water", "amount": 45},
+        {"name": "Internet", "amount": 55}
+      ],
+      "total": 240,
+      "range": "$200–300"
+    },
+    "food": {
+      "items": [
+        {"name": "Groceries", "amount": 400},
+        {"name": "Eating Out", "amount": 260}
+      ],
+      "total": 660,
+      "range": "$530–790"
+    },
+    "transportation": {
+      "items": [
+        {"name": "Car Payment", "amount": 450},
+        {"name": "Gas", "amount": 200},
+        {"name": "Insurance", "amount": 220},
+        {"name": "Maintenance", "amount": 55}
+      ],
+      "total": 925,
+      "range": "$800–1,050",
+      "notes": "Car needed in Miami, high insurance"
+    },
+    "lifestyle": {
+      "items": [
+        {"name": "Cell Phone", "amount": 75},
+        {"name": "Gym", "amount": 45},
+        {"name": "Entertainment", "amount": 280}
+      ],
+      "total": 400,
+      "range": "$320–550"
+    }
+  },
+
+  "summary": {
+    "total_expenses": 4225,
+    "savings": -182,
+    "savings_pct": -5,
+    "badge": {
+      "emoji": "🔴",
+      "text": "Risky"
+    }
+  },
+
+  "disclaimer": {
+    "inflation_note": "~5% inflation adjusted to 2026",
+    "assumptions": "Single adult, one car, employer healthcare. Lifestyle varies.",
+    "variation_note": "Actual costs may vary by neighborhood and lifestyle."
+  },
+
+  "comfort_salary": {
+    "annual_salary": 82000,
+    "monthly_gross": 6833,
+    "jobs": [
+      {"title": "Software Developer", "salary": "$80-110K"},
+      {"title": "Financial Analyst", "salary": "$75-100K"},
+      {"title": "Marketing Manager", "salary": "$78-105K"},
+      {"title": "Registered Nurse", "salary": "$72-95K"},
+      {"title": "Real Estate Manager", "salary": "$80-110K"}
+    ]
+  },
+
+  "video_prompts": {
+    "hook": "Dramatic vertical view of {city} {state_full} skyline at sunset, {landmarks}, mobile wallpaper style",
+    "income": "Modern {city} office, paycheck on desk, laptop, {state_full} professional setting, {vibe}",
+    "taxes": "Tax documents on desk, calculator, W-2 form, no state income tax, {state_full} flag, simple paperwork",
+    "takehome": "Smartphone banking app, {state_full} bank, direct deposit notification, good balance",
+    "housing": "Modern {city} apartment complex, {state_full} style, pool area, for rent sign, sunny day",
+    "utilities": "Electric meter on wall, AC unit, utility bills, {climate}, home utilities",
+    "food": "{grocery_store} grocery store, shopping cart with balanced groceries, milk carton, eggs, orange juice, fresh fruits, vegetables, bread loaf, meat package, cheese, healthy food shopping",
+    "transport": "Modern Ford or Toyota car at {city} gas station, filling up fuel, {state_full} car culture, clean suburban gas station, everyday commute",
+    "lifestyle": "Smartphone with apps, gym membership card, entertainment tickets, lifestyle spending",
+    "total": "Budget spreadsheet on laptop, expense tracking app, {city} cost breakdown",
+    "savings": "Piggy bank with coins, savings growing, financial security, {state_full} prosperity",
+    "badge": "Clean gradient background, {city} skyline silhouette, {state_full} palm tree icon, infographic style",
+    "comfort": "Professional office workers, diverse careers, {city} business district, finance professionals, career growth",
+    "source": "Clean dark background with subtle document texture, official data style, infographic"
+  }
+}
